@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.test.example
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary uploads
+backend/public/temp/*
+!backend/public/temp/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
